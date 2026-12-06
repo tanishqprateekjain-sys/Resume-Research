@@ -13,7 +13,7 @@ Both paired uncertainty intervals include zero. A keyword scorer reversed the di
 
 ## Reproduce the brief
 
-[Download or open the notebook](Reproduce.ipynb). Run all cells to rebuild the rankings, paired uncertainty intervals and chart. Inputs for this analysis are embedded in the notebook. The [score table](data/scores.csv) contains all 250 distinct résumé-version and vacancy pairs. The [vacancy catalogue](jobs.csv) links to each original posting.
+[Download or open the notebook](Reproduce.ipynb). Run all cells to rebuild the rankings, paired uncertainty intervals and chart. Inputs for this analysis are embedded in the notebook. The [score table](scores.csv) contains all 250 distinct résumé-version and vacancy pairs. The [vacancy catalogue](jobs.csv) links to each original posting.
 
 ## Rebuild scores from source documents
 

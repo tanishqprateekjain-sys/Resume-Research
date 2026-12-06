@@ -93,7 +93,7 @@ def main():
         j['scored_text'] = j['title']+'. '+job_text(jid, path)
         verify(j['scored_text'].encode(), j['text_sha256'], jid)
     write(out/'job_postings.csv', jobs)
-    shutil.copyfile(ROOT/'data'/'baseline_groups.csv',out/'baseline_groups.csv')
+    shutil.copyfile(ROOT/'baseline_groups.csv',out/'baseline_groups.csv')
     modeldir = CACHE/'model'
     for fname, expected in json.loads((ROOT/'model_hashes.json').read_text()).items():
         path=fetch(f'https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/{REVISION}/{fname}', 'model/'+Path(fname).name)
@@ -101,7 +101,7 @@ def main():
     run(out,modeldir,json.loads((ROOT/'edits.json').read_text(encoding='utf8')))
     compare(out)
     for f,cols in [('scores.csv',['match_score']),('candidate_results.csv',['rank_before','rank_after','change']),('gap_results.csv',['before','after']),('keyword_check.csv',['change'])]:
-        ref, got = read(ROOT/'data'/f),read(out/f)
+        ref, got = read(ROOT/f),read(out/f)
         assert len(ref)==len(got)
         for a,b in zip(ref,got):
             for col in cols: np.testing.assert_allclose(float(a[col]),float(b[col]),rtol=0,atol=.001)
