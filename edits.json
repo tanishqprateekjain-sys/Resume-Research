@@ -1,0 +1,122 @@
+[
+  [
+    "R17",
+    3,
+    9,
+    "• Estimated the cost of transporting a farmer’s product to a buyer. Used Geolocation, Geocoding and Place APIs to locate the buyer and nearby stations, then used Selenium to retrieve the shortest distance from the railway website.\n• Automated the cost calculation in Python and prepared the code for the website backend. Buyers could obtain a cost once they allowed location access. Other tools included Zapier, Airtable, Pandas, Airtable Python Wrapper and Requests."
+  ],
+  [
+    "R26",
+    8,
+    13,
+    "• Investigated agricultural business problems and how satellite data could inform a solution. For an agro-industry facility-location project, documented the problem in a business requirements document and the proposed solution in a product requirements document.\n• Defined the needs statement, identified avoided cost as the primary metric, and included supporting KPIs. Prepared a RAID framework and product roadmap while learning about the product manager’s role."
+  ],
+  [
+    "R02",
+    10,
+    17,
+    "• Built a voter database with Python, Selenium and PyAutoGUI for a political campaign analytics dashboard. Used Excel to map polling booths and Python to clean data and automate election-result calculations.\n• Created interactive pages in R Shiny and hosted the dashboard on Shiny Server. It displayed voter lists by constituency, demographic and results maps, booth-level visualizations, estimates of voter persuadability, party vote shares and projected turnout from past results. Real-time campaign tabs and Plivo bulk messaging supported campaign management."
+  ],
+  [
+    "R01",
+    8,
+    11,
+    "• Analyzed 123000 data points across 20 variables from BIBA’s online store using text mining. Applied text segmentation, named entity recognition and feature extraction to filter negative keywords.\n• Used sentiment analysis to remove irrelevant text and compiled the relevant keywords in a database. Worked with the R&D team and presented a report to the CEO and the client."
+  ],
+  [
+    "R03",
+    21,
+    26,
+    "• Prepared monthly Amtrak ridership data in R and visualized individual features to forecast passenger totals.\n• Compared a linear trend, a polynomial trend with seasonality, and ARIMA using root mean square forecast error. Selected ARIMA for the forecast."
+  ],
+  [
+    "R28",
+    9,
+    14,
+    "• Explored and visualized buyers’ purchase histories to recommend crops, with the aim of increasing sales. Built a popularity-based recommender for general suggestions and implemented user- and item-based collaborative filtering.\n• Measured similarities with Euclidean distance, Pearson correlation and cosine similarity. Used the Surprise library to build a matrix-factorization recommender with singular value decomposition and evaluated predictions using RMSE and MAE."
+  ],
+  [
+    "R08",
+    33,
+    35,
+    "• Used five years of store sales data to forecast three months of demand for 50 items across 10 stores.\n• Preprocessed and visualized the data in R, then built and compared forecasting models."
+  ],
+  [
+    "R29",
+    31,
+    37,
+    "• Investigated which features of e-learning mattered at IIT Kanpur. Defined the management decision, research questions and hypotheses, then designed a cross-sectional study and a survey using rating scales.\n• Collected 200+ observations through online surveys, focus groups and individual interviews. Used SPSS for exploratory and descriptive analysis and tested hypotheses with one- and two-sample t-tests and a chi-squared test. The study used convenience sampling."
+  ],
+  [
+    "R12",
+    27,
+    31,
+    "• Analyzed 7043 customer records with 21 features, including tenure, online security and paperless billing. Explored correlations, balanced the data using SMOTE and used recursive feature elimination to select 15 baseline predictors.\n• Compared logit and probit models, removing predictors using p-values and variance inflation factors. Logit performed better, with about 79% accuracy, 73.8% precision, 62.4% recall and an area under the ROC curve of 0.83."
+  ],
+  [
+    "R16",
+    9,
+    12,
+    "• Cleaned and stemmed text from 156,061 records to classify movie reviews into five sentiment categories. Used upsampling, a word cloud, bag-of-words features, TF-IDF and n-grams.\n• Compared classification accuracy across decision trees (58%), naïve Bayes (60%), KNN (62%), logistic regression (64%) and random forests (64%). Hyperparameter tuning and a voting ensemble yielded 65% accuracy on the test set."
+  ],
+  [
+    "R21",
+    29,
+    33,
+    "• Designed a cross-sectional survey using Likert scales and gathered responses from people in multiple states through online surveys, focus groups and individual interviews.\n• Used SPSS for exploratory and descriptive analysis and tested the hypothesis with a t-test at the 90% confidence level. The analysis identified price, customer service, discounts, durability and features as factors associated with sales."
+  ],
+  [
+    "R27",
+    14,
+    17,
+    "• Visualized five years of daily prices and returns for NIFTY 100 stocks and presented their time-series characteristics. Examined the distribution of returns with histograms and Q-Q plots.\n• Constructed a Markowitz portfolio and plotted the efficient frontier and security market line to illustrate underpriced and overpriced stocks. Ran a virtual portfolio of 15 higher-Sharpe-ratio stocks on Moneybhai for one month."
+  ],
+  [
+    "R15",
+    8,
+    11,
+    "• Estimated building values from historical property records and remote-sensing data. Extracted local amenities using QGIS and OpenStreetMap and calculated building-to-amenity distances with the Haversine formula.\n• Modeled valuations using linear and polynomial regression, K-nearest neighbors, support vector machines, decision trees and random forests. The random forest returned an R-squared value of 0.895."
+  ],
+  [
+    "R05",
+    14,
+    17,
+    "• Built a Power BI dashboard to summarize key metrics from a retail corporation’s anonymized vendor invoices.\n• Visualized quarterly and annual invoice data by line of business, vendor location and the bank handling the invoice."
+  ],
+  [
+    "R13",
+    17,
+    21,
+    "• Estimated pickup demand by area in New York City from a dataset with 19 features. Visualized the data and used K-means clustering and time bins to prepare it for analysis.\n• Tuned and compared simple, weighted and exponentially weighted moving averages alongside linear regression, random forests and boosting. Evaluated forecasts using mean absolute percentage error. The exponentially weighted moving average returned 0.1293."
+  ],
+  [
+    "R04",
+    10,
+    19,
+    "• Prepared watch sales and product-feature data for a choice model in R. Fit the model by price segment using choicemodelR. Wrote a function to compare predicted choices with purchases and selected the best-fitting model for each segment.\n• Fit splines to price and utility data to estimate utility at new prices, including points beyond the observed price range. Formulated a constrained optimization problem to identify a revenue-maximizing price."
+  ],
+  [
+    "R20",
+    10,
+    14,
+    "• Analyzed five years of sales for 50 items across 10 stores to forecast the next three months. Examined trends, cycles and seasonality, and used a Dickey-Fuller test to check for nonstationarity.\n• Transformed the series for ARIMA and used ACF and PACF plots to select autoregressive and moving-average terms. Prophet gave the best forecast, with a symmetric mean absolute percentage error of 1.89."
+  ],
+  [
+    "R18",
+    24,
+    29,
+    "• Prepared, summarized and visualized movie data in Python to predict worldwide box office revenue from 22 predictors. The training and test datasets contained 4398 and 3000 movies, respectively.\n• Compared linear regression, random forests, SVM, decision trees, KNN, LGBM and XGBoost. LGBM returned an RMSE of 1.89124 and XGBoost 1.95831. Tools included pandas, seaborn, matplotlib, wordcloud, NLTK, scikit-learn and eli5."
+  ],
+  [
+    "R25",
+    9,
+    11,
+    "• Designed a web tool to replace an Excel tool used to plan warehouse operations against customer contract requirements. The planning scope covered space requirements and capital, labor and operating expenditures.\n• Used Python with Flask and SQLAlchemy, together with HTML and CSS, to design the tool."
+  ],
+  [
+    "R24",
+    16,
+    23,
+    "• Assessed maintenance schedules using two risk measures expressed in euros, mean cost and expected excess. Built two mixed-integer linear models in Python subject to business rules and operating constraints. One minimized mean cost, and the other minimized both measures. Solved the models with CPLEX.\n• Planned further work on heuristics to generate schedules within practical computation times, taking account of operating rules and the economic value of reliable supply."
+  ]
+]
